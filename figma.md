@@ -1,1 +1,1 @@
-![](https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1)
+https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1
