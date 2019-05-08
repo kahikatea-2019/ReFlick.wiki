@@ -1,6 +1,9 @@
 # Current desktop design:
 https://wireframe.cc/7gzey3
 
+#Current phone design: Initial basic view. Will update regularly.
+https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1
+
 Header: (Title)
 *ReFlick ==> Description if desired.
 
