@@ -4,6 +4,9 @@
 # Current phone design: Initial basic view. Will update regularly.
 > https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1
 
+## Modern design implementation
+- https://99designs.com/blog/trends/web-design-trends-2019/
+
 ### Header: (Title)
 - [ ] Agree on a title for the header (And a slogan?)
    - i.e. **ReFlick** ==> Description if desired.
