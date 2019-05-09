@@ -6,7 +6,7 @@
 
 ### Header: (Title)
 - [ ] Agree on a title for the header (And a slogan?)
-   - i.e.**ReFlick** ==> Description if desired.
+   - i.e. **ReFlick** ==> Description if desired.
 
 ### Colours: (component)
 - [X] Container for left bar
