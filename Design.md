@@ -1,27 +1,39 @@
 # Current desktop design:
-https://wireframe.cc/7gzey3
+> https://wireframe.cc/7gzey3
 
-#Current phone design: Initial basic view. Will update regularly.
-https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1
+# Current phone design: Initial basic view. Will update regularly.
+> https://www.figma.com/file/bAqI4Egk5RiDHJXjpLD9TKLZ/Untitled?node-id=0%3A1
 
-Header: (Title)
-*ReFlick ==> Description if desired.
+### Header: (Title)
+- [ ] Agree on a title for the header (And a slogan?)
+   - i.e.**ReFlick** ==> Description if desired.
 
-ColourBar: (component)
-* responsive bar containing the colours
-* sliding bar in cellphone view
+### Colours: (component)
+- [X] Container for left bar
+- [X] Integrate component for individual colours
+  * Responsiveness:
+    - [ ] Component changing into a bar for smaller devices
 
-Colours: (Component)
-* Little icon on the bottom right is the relevant frame it takes you to.
+### Colour: (Component)
+- [ ] Choice of different colours & assignment of frames
 
-Canvas: (Component)
-* Drawing component, needs to save data to a state.
+### Canvas: (Component)
+- [ ] Drawing component
+- [ ] Ability to switch frame
+- [ ] Ability to switch colours
+- [ ] Ability to switch pen size
+- [ ] Ability to save
 
-FrameBar (Component)
-* responsive bar containing the frames
-*slidding bar on cellphone view
+### FrameBar (Component)
+- [X] Container for right bar
+- [X] Integrate component for individual frames
+  * Responsiveness:
+    - [ ] Component changing into a bar for smaller devices
 
-Frames: (Component)
-* Number displayed on the frames (ordered).
+### Frames: (Component)
+- [X] Numbers displayed on the frames (ordered).
+- [ ] Frame to load a new canvas on click (Possibly Redux)
 
-About Us: Page about the game, we might also need a help button
+### About Us: 
+- [ ] Page about our vision and goal
+- [ ] Help button --> Instructions on how to play the game
