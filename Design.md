@@ -40,3 +40,8 @@
 ### About Us: 
 - [ ] Page about our vision and goal
 - [ ] Help button --> Instructions on how to play the game
+
+### Stretch (via SuperStretch API): 
+- [ ] Multiple themes and the ability to switch them.
+- [ ] Transition (Subtle) && delayed (0.25s?) 
+- [ ] Glitch effects on the website's first visit
